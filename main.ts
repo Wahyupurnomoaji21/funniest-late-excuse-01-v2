@@ -47,6 +47,7 @@ function main(): void {
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "entry.txt"), ENTRY, "utf8");
   console.log(`wrote ${ENTRY.length}-char entry to ${join(dir, "entry.txt")}`);
+  console.log(`entry: ${ENTRY}`);
 }
 
 main();
